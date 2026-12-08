@@ -1,0 +1,4 @@
+ここに作品詳細用の追加画像を配置します。既存のimagesフォルダは変更しません。
+js/projects.js末尾のサンプルを参考に、detailImagesに画像のパスと説明を追加してください。
+例：detail_images/work-06-inside.jpg
+元の作品デザインが確認できる高解像度画像を使用してください。
